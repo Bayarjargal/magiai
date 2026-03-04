@@ -1,0 +1,49 @@
+[00:00:02.984] Server  LOG     ✓ Ready in 2.3s
+[00:00:06.024] Server  LOG     ○ Compiling / ...
+[00:00:08.732] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:27.794] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:42.161] Browser ERROR   In HTML, %s cannot be a descendant of <%s>.
+This will cause a hydration error.%s <ul> p 
+
+  ...
+    <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+      <LoadingBoundary name="/" loading={Promise}>
+        <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+          <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+            <RedirectBoundary>
+              <RedirectErrorBoundary router={{...}}>
+                <InnerLayoutRouter url="/#training" tree={[...]} params={{}} cacheNode={{rsc:Promise, ...}} ...>
+                  <SegmentViewNode type="page" pagePath="page.tsx">
+                    <SegmentTrieNode>
+                    <Page>
+                      <div className="min-h-dvh">
+                        <header>
+                        <main>
+                          <Hero>
+                            <section id="home" className="relative">
+                              <div>
+                              <div className="mx-auto gr...">
+                                <div>
+                                  <p>
+                                  <h1>
+>                                 <p className="mt-5 max-w-xl text-base leading-7 text-zinc-700 sm:text-lg">
+>                                   <ul>
+                                  ...
+                                ...
+                          ...
+                        ...
+                  ...
+                ...
+
+[00:15:30.784] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:28.919] Server  LOG     ✓ Compiled in 40ms
+[00:18:45.170] Server  LOG     ✓ Compiled in 154ms
+[00:47:09.122] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:47:38.740] Server  ERROR   ⨯ ReferenceError: IconF is not defined
+[00:47:38.914] Browser ERROR   uncaughtError: ReferenceError: IconF is not defined
+[00:47:41.714] Server  ERROR   ⨯ ReferenceError: IconFacebook is not defined
+[00:47:42.266] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:47:42.268] Browser ERROR   uncaughtError: ReferenceError: IconFacebook is not defined
+[00:48:38.659] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:53:32.619] Server  LOG     ✓ Compiled in 27ms
+[00:55:40.843] Server  LOG     ✓ Compiled in 328ms

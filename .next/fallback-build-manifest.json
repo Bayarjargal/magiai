@@ -1,0 +1,12 @@
+{
+  "pages": {
+    "/_app": []
+  },
+  "devFiles": [],
+  "polyfillFiles": [],
+  "lowPriorityFiles": [
+    "static/BU8T-usVRI_fg_m2-rigB/_ssgManifest.js",
+    "static/BU8T-usVRI_fg_m2-rigB/_buildManifest.js"
+  ],
+  "rootMainFiles": []
+}
